@@ -4,7 +4,7 @@
 # Automated:  sh install.sh <install|uninstall> <claude|codex|all>
 set -e
 
-RAW="${STATUSLINE_RAW_BASE:-https://raw.githubusercontent.com/zamax14/claude-statusline/main}"
+RAW="${STATUSLINE_RAW_BASE:-https://raw.githubusercontent.com/JoseVelazcoH/claude-statusline/main}"
 CLAUDE_DIR="${CLAUDE_HOME:-$HOME/.claude}"
 CODEX_DIR="${CODEX_HOME:-$HOME/.codex}"
 TTY="${STATUSLINE_TTY:-/dev/tty}"
